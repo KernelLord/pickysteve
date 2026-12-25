@@ -15,6 +15,8 @@ https://github.com/user-attachments/assets/8750946b-36be-4c48-bf73-79513451d1f5
   <img src="https://img.shields.io/badge/python-3.11%2B-blue" alt="python 3.11+">
   <img src="https://github.com/KernelLord/pickysteve/actions/workflows/ci.yml/badge.svg" alt="CI">
 </p>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kernellord-pickysteve-e708ef2e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kernellord-pickysteve-e708ef2e)
+
 
 PickySteve is a lightweight orchestration layer. A cheap model figures out which skill a request
 actually needs, retrieves that one skill, and hands a small, focused, untrusted-data-boundaried
